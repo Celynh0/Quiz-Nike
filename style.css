@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background:linear-gradient(135deg, red, white );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.caixa {
+    width: 100%;
+    max-width: 530px;
+    background: white;
+    padding: 24px 28px;
+    border-radius: 14px;
+    box-shadow: 0 6px 16px black;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 8px;
+    color: black;
+}
+
+.sub {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: black;
+}
+
+#progresso {
+    text-align: right;
+    font-size: 13px;
+    color: black;
+    margin-bottom: 8px;
+}
+
+#tela-inicio p {
+    margin-bottom: 12px;
+}
+.tela { display: none; }
+
+.tela.ativa { display: block; }
+
+.pergunta {
+    margin-bottom: 14px;
+    font-weight: bold;
+    color: black;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    cursor: pointer;
+    color: black;
+}
+

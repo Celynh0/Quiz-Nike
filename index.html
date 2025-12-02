@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <style></style>
+    <div class="caixa">
+        <h1>Quiz Air Max</h1>
+        <p class="sub">Clique em começar, responda e veja sua pontuação final !</p>
+
+        <div id="Tela inicial" class="Tela ativa">
+            <p>São 5 perguntas de multipla escolha sobre a linha de calçados Air Max da Nike</p>
+            <button class="btn-principal" onclick="IniciarQuiz()">Começar</button>
+        </div>
+
+        <div id="tela-quiz" class="tela">
+            <p id="progresso"></p>
+            <p id="texto-pergunta" class="pergunta"></p>
+            <label>
+                <input type="radio" name="opcao" value="0" id="op0">
+                <span id="texto-op0"></span>
+            </label>
+            <label>
+                <input type="radio" name="opcao" value="1" id="op1">
+                <span id="texto-op1"></span>
+            </label>
+            <label>
+                <input type="radio" name="opcao" value="2" id="op2">
+                <span id="texto-op2"></span>
+            </label>
+            <label>
+                <input type="radio" name="opcao" value="3" id="op3">
+                <span id="texto-op3"></span>
+            </label>
+
+            <p id="aviso"></p>
+            <button class="btn-principal" onclick="proximaPergunta()">Proxima</button>
+        </div>
+        <div id="tela-final" class="tela">
+            <p class="pergunta">Resultado:</p>
+            <h2 id="resultado">VocÊ acertou 1 de 5 perguntas</h2>
+            <button class="btn-secundario" onclick="reiniciar()">Tentar Novamente</button>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
